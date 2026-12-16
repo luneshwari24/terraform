@@ -36,3 +36,7 @@ resource "aws_security_group" "main" {
 }
 
 
+resource"aws_s3_bucket" "main" {
+  bucket = "luneshwari123"
+  acl    = "private"
+}
